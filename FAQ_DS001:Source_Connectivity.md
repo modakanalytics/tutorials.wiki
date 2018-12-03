@@ -6,12 +6,14 @@ There are a few things to consider in relationship to the source that you may wi
 * For proprietary drivers such as Oracle, you will need to update the classpath to reflect the location of the driver.
 
 > {
+
 >     "name": "oracle_all",
 >     "type": "oracle", 
 >     "description": "This is Oracle Connection profile",
 >     "jdbc_driver": "oracle.jdbc.driver.OracleDriver",
->     "jdbc_url": "<EDIT TO ADD JDBC ORACLE DRIVER>",
->     "username": "<EDIT TO ADD USERNAME>", 
->     "passwd": "<EDIT TO ADD ENCRYPTED PASSWORD>", 
->     "encrypted_passwd": "Y"
+>     "jdbc_url": "<**EDIT TO ADD JDBC ORACLE DRIVER**>",
+>     "username": "<**EDIT TO ADD USERNAME**>", 
+>     "passwd": "<**EDIT TO ADD ENCRYPTED PASSWORD**>", 
+>     "encrypted_passwd": "**Y**"
+
 > }
