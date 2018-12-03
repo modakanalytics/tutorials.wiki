@@ -1,2 +1,3 @@
 * [Home](https://github.com/modakanalytics/tutorials/wiki)
-**    FAQs
+  * DataSpider FAQs
+    * [Source connectivity](https://github.com/modakanalytics/tutorials/wiki/DS_FAQ_1)
