@@ -3,5 +3,5 @@ When the tutorial example runs to move data from the tutorial database to a set 
 
   * [Creating the Bots](https://github.com/modakanalytics/tutorials/blob/master/example/messages/botfactory_msg.json)
   * [Fetching the table list](https://github.com/modakanalytics/tutorials/blob/master/example/messages/fetch_tables.json)
-  * [Fetching the data](https://github.com/modakanalytics/tutorials/blob/master/example/messages/fetch_dat.json)
+  * [Fetching the data](https://github.com/modakanalytics/tutorials/blob/master/example/messages/fetch_data.json)
   * [Writing to a file](https://github.com/modakanalytics/tutorials/blob/master/example/messages/data_to_write.json)
